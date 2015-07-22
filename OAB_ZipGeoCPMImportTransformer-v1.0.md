@@ -1,0 +1,1 @@
+The OAB_ZipGeoCPMImportTransformer is able to process zip files that contain a structure that is according to the [GeoCPM folder spec] (https://github.com/cismet/geocpm-wupp/wiki/OAB_FolderGeoCPMImportTransformer-v1.0). It simply unpacks the zip content and processes it using the ``OAB_FolderGeoCPMImportTransformer``.
