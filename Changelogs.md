@@ -1,3 +1,13 @@
+### New in version 1.1
+[[issue #3] (https://github.com/cismet/geocpm-wupp/issues/3)] Contractor only from fixed list
+
+[[issue #4] (https://github.com/cismet/geocpm-wupp/issues/4)] State DEM, Alkis and Verdis properties
+
+[[issue #5] (https://github.com/cismet/geocpm-wupp/issues/5)] New property calculation mode
+
+[[issue #6] (https://github.com/cismet/geocpm-wupp/issues/6)] New property sewer network model
+
+
 ### New in version 1.0.1
 [[issue #1] (https://github.com/cismet/geocpm-wupp/issues/1)] Enforce natural ordering of files during folder import transformation
 
