@@ -1,3 +1,12 @@
+### New in version 2.0
+[[issue #10] (https://github.com/cismet/geocpm-wupp/issues/10)] More efficient views
+
+[[issue #8] (https://github.com/cismet/geocpm-wupp/issues/8)] Make SQL generator statements accessible
+
+[[issue #9] (https://github.com/cismet/geocpm-wupp/issues/9)] Introduction of keys
+
+[[issue #7] (https://github.com/cismet/geocpm-wupp/issues/7)] Incorrect SQL on German systems
+
 ### New in version 1.1
 [[issue #3] (https://github.com/cismet/geocpm-wupp/issues/3)] Contractor only from fixed list
 
