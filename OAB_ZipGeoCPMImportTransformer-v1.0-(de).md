@@ -1,1 +1,0 @@
-Der OAB_ZipGeoCPMImportTransformer kann Zip-Dateien verarbeiten, die eine Struktur, wie in der [GeoCPM Ordner Spezifikation]() beschrieben, enthalten. Er entpackt den Zip-Inhalt in ein temporäres Verzeichnis (innerhalb des Standard-Verzeichnis für temporäre Dateien des Systems) und verarbeitet es mit Hilfe des ``OAB_FolderGeoCPMImportTransformer``.
